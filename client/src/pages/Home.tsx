@@ -151,7 +151,7 @@ export default function Home() {
     <div className="min-h-screen bg-background">
       <Header phoneNumber={phoneNumber} />
       <HeroSection
-        title="Same Day Appliance Repair Gainesville"
+        title="Same Day Appliance Repair"
         subtitle="Your local, trusted source for reliable appliance repair services with 30+ years of experience. We specialize in premium brands with unparalleled expertise and same-day service."
         phoneNumber={phoneNumber}
         serviceAreas="Gainesville, Alachua, Newberry, High Springs, Archer, and all surrounding areas"
