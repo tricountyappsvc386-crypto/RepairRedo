@@ -4,7 +4,9 @@ import ServiceCard from "@/components/ServiceCard";
 import BrandCard from "@/components/BrandCard";
 import StatsCard from "@/components/StatsCard";
 import Footer from "@/components/Footer";
-import { Refrigerator, WashingMachine, Wind, Flame, WineOff, AlertCircle, Clock, Shield, Award, Wrench } from "lucide-react";
+import ServiceRequestForm from "@/components/ServiceRequestForm";
+import { Refrigerator, WashingMachine, Wind, Flame, WineOff, AlertCircle, Clock, Shield, Award, Wrench, Phone } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export default function Home() {
   const phoneNumber = "(352) 555-0100";
@@ -268,6 +270,43 @@ export default function Home() {
                 Ocala, Lake City, Palatka, Starke, and nearby communities
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-primary text-primary-foreground">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+            Ready for Premium Service?
+          </h2>
+          <p className="text-lg text-primary-foreground/90 mb-8">
+            Experience the difference of working with certified luxury appliance specialists. Same-day service available for emergency repairs.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <ServiceRequestForm 
+              trigger={
+                <Button 
+                  size="lg"
+                  variant="secondary"
+                  className="bg-background text-foreground hover-elevate active-elevate-2 min-w-[220px]"
+                  data-testid="button-schedule-footer"
+                >
+                  Schedule Service Online
+                </Button>
+              }
+            />
+            <Button 
+              size="lg"
+              variant="outline"
+              className="border-primary-foreground/30 text-primary-foreground hover-elevate active-elevate-2 min-w-[220px]"
+              asChild
+              data-testid="button-call-footer"
+            >
+              <a href={`tel:${phoneNumber.replace(/\D/g, '')}`}>
+                <Phone className="w-5 h-5 mr-2" />
+                Call Now: {phoneNumber}
+              </a>
+            </Button>
           </div>
         </div>
       </section>
