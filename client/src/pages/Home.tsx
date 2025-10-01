@@ -1,3 +1,4 @@
+import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import EmergencyBanner from "@/components/EmergencyBanner";
 import ServiceCard from "@/components/ServiceCard";
@@ -9,7 +10,7 @@ import { Refrigerator, WashingMachine, Wind, Flame, WineOff, AlertCircle, Clock,
 import { Button } from "@/components/ui/button";
 
 export default function Home() {
-  const phoneNumber = "(352) 555-0100";
+  const phoneNumber = "(352) 338-3600";
 
   const services = [
     {
@@ -148,6 +149,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background">
+      <Header phoneNumber={phoneNumber} />
       <HeroSection
         title="Same Day Appliance Repair Gainesville"
         subtitle="Your local, trusted source for reliable appliance repair services with 30+ years of experience. We specialize in premium brands with unparalleled expertise and same-day service."
